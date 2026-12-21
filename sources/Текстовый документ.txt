@@ -1,3 +1,76 @@
 create table client (
-id
-full_name
+client_id int auto_increment not null,  
+full_name varchar(100) not null,
+number varchar (20) not null,
+email varchar (50) not null,
+address varchar(100) not null,
+PRIMARY KEY (client_id)
+);
+
+create table manager (
+manager_id int auto_increment not null,  
+full_name varchar(100) not null,
+PRIMARY KEY (manager_id)
+);
+
+create table educator (
+educator_id int auto_increment not null,  
+full_name varchar(100) not null,
+PRIMARY KEY (educator_id)
+);
+
+create table service_type (
+serv_type_id int auto_increment not null,
+name varchar(100) not null,
+PRIMARY KEY (serv_type_id),
+UNIQUE KEY uq_st (name)
+);
+
+create table direction (
+dir_id int auto_increment not null,
+serv_type_id int not null,
+name varchar(100) not null,
+PRIMARY KEY (dir_id),
+CONSTRAINT fk_dir_st
+	FOREIGN KEY (serv_type_id) REFERENCES service_type(serv_type_id)
+	ON DELETE RESTRICT ON UPDATE CASCADE
+);
+
+create table subscription (
+sub_id int auto_increment not null,
+client_id int not null,
+manager_id int not null,
+dir_id int not null,
+name varchar(100) not null,
+start_date date not null,
+price decimal(10,2) not null,
+status enum('active','frozen', 'closed') not null default 'active',
+PRIMARY KEY (sub_id),
+KEY idx_sub_client(client_id),
+KEY idx_sub_manager(manager_id),
+KEY idx_sub_dir(dir_id),
+CONSTRAINT fk_sub_client
+	FOREIGN KEY (client_id) REFERENCES client(client_id)
+	ON DELETE CASCADE ON UPDATE CASCADE,
+CONSTRAINT fk_sub_manager
+	FOREIGN KEY (manager_id) REFERENCES manager(manager_id)
+	ON DELETE RESTRICT ON UPDATE CASCADE,
+CONSTRAINT fk_sub_dir
+	FOREIGN KEY (dir_id) REFERENCES direction(dir_id)
+	ON DELETE CASCADE ON UPDATE CASCADE
+);
+
+create table educator_direction (
+ed_dir_id int auto_increment not null,
+dir_id int not null,
+educator_id int not null,
+PRIMARY KEY (ed_dir_id),
+UNIQUE KEY uq_ed_dir (dir_id, educator_id),
+KEY idx_ed_educator(educator_id),
+CONSTRAINT fk_ed_direction
+	FOREIGN KEY (dir_id) REFERENCES direction(dir_id)
+	ON DELETE CASCADE ON UPDATE CASCADE,
+CONSTRAINT fk_ed_educator
+	FOREIGN KEY (educator_id) REFERENCES educator(educator_id)
+	ON DELETE CASCADE ON UPDATE CASCADE
+);
