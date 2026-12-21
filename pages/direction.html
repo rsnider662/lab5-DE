@@ -8,74 +8,105 @@
     <script src="../scripts/calc.js" defer></script>
 </head>
 <body>
-    <h1>Направления</h1>
     <section>
-        <div class="block">
-            <div class="img"><img src="" alt=""></div>
-            <div>
-                <h3>Аргентинское танго</h3>
-                <p class="price">от 800 руб</p>
-                <p>Аргентинское танго – это квинтэссенция страсти. Мало найдется танцев, которые так же сближают партнеров, как этот. Уже аргентинское танго покоряет сердца танцоров, которые преданно и навсегда влюбляются в эти движения и эмоции, и зрителей, которым передается волна куража со сцены.</p>
-            </div>
+        <div class="center">
+            <h2>Направления</h2>
         </div>
-        <div class="block">
-            <div class="img"><img src="" alt=""></div>
-            <div>
-                <h3>Латина</h3>
-                <p class="price">от 625 руб</p>
-                <p>Латина – это микс различных танцев, таких как бачата, сальса, мамбо, ча-ча-ча, румба и так далее. Обычно под латиной подразумевается парное исполнение, однако есть и такое направление, как соло-латина, где танцор выступает в одиночестве.</p>
+        <div class="content">
+            <div class="block">
+                <div class="img"><img src="" alt=""></div>
+                <div>
+                    <h3>Аргентинское танго</h3>
+                    <p class="price">от 800 руб</p>
+                    <p>Аргентинское танго – это квинтэссенция страсти. Мало найдется танцев, которые так же сближают партнеров, как этот. Уже аргентинское танго покоряет сердца танцоров, которые преданно и навсегда влюбляются в эти движения и эмоции, и зрителей, которым передается волна куража со сцены.</p>
+                </div>
             </div>
-        </div>
-        <div class="block">
-            <div class="img"><img src="" alt=""></div>
-            <div>
-                <h3>Фокстрот</h3>
-                <p class="price">от 300 руб</p>
-                <p>Фокстрот – очень романтичный парный танец, входящий в европейскую спортивную бальную программу. Он отличается плавностью и мягкостью движений, их свободой и маневренностью. Увидев фокстрот однажды, в него нельзя не влюбиться.</p>
+            <div class="block">
+                <div class="img"><img src="" alt=""></div>
+                <div>
+                    <h3>Латина</h3>
+                    <p class="price">от 625 руб</p>
+                    <p>Латина – это микс различных танцев, таких как бачата, сальса, мамбо, ча-ча-ча, румба и так далее. Обычно под латиной подразумевается парное исполнение, однако есть и такое направление, как соло-латина, где танцор выступает в одиночестве.</p>
+                </div>
             </div>
-        </div>
-        <div class="block">
-            <div class="img"><img src="" alt=""></div>
-            <div>
-                <h3>Венский вальс</h3>
-                <p class="price">от 900 руб</p>
-                <p>Венский вальс является слегка ускоренной разновидностью классического (английского) медленного вальса. Его отличительная черта – напор, особенно выраженный в движении первого такта.</p>
+            <div class="block">
+                <div class="img"><img src="" alt=""></div>
+                <div>
+                    <h3>Фокстрот</h3>
+                    <p class="price">от 300 руб</p>
+                    <p>Фокстрот – очень романтичный парный танец, входящий в европейскую спортивную бальную программу. Он отличается плавностью и мягкостью движений, их свободой и маневренностью. Увидев фокстрот однажды, в него нельзя не влюбиться.</p>
+                </div>
+            </div>
+            <div class="block">
+                <div class="img"><img src="" alt=""></div>
+                <div>
+                    <h3>Венский вальс</h3>
+                    <p class="price">от 900 руб</p>
+                    <p>Венский вальс является слегка ускоренной разновидностью классического (английского) медленного вальса. Его отличительная черта – напор, особенно выраженный в движении первого такта.</p>
+                </div>
             </div>
         </div>
     </section>
     <section>
-        <div class="calc">
+        <div class="center">
             <h2>Калькулятор</h2>
-            <label>
-                Выбор направления
-                <select name="direction" id="direction">
-                    <option value="0">-</option>
-                    <option value="800">Аргентинское танго</option>
-                    <option value="625">Латина</option>
-                    <option value="300">Фокстрот</option>
-                    <option value="900">Венский вальс</option>
-                </select>
-            </label>
-            <label>
-                Количество занятий
-                <select name="amount" id="amount">
-                    <option value="1">1</option>
-                    <option value="10">10</option>
-                    <option value="20">20</option>
-                    <option value="30">30</option>
-                </select>
-            </label>
-            <label>
-                Уровень подготовки
-                <select name="level" id="level">
-                    <option value="1">Начальный</option>
-                    <option value="2">Базовый</option>
-                    <option value="3">Продвинутый</option>
-                </select>
-            </label>
-            <h3>Итого: <b id="total">0</b> руб.</h3>
+        </div>
+        <div class="calc">
+            <div class="center">
+                <label>
+                    Выбор направления
+                    <p>
+                        <select name="direction" id="direction">
+                            <option value="0">-</option>
+                            <option value="800">Аргентинское танго</option>
+                            <option value="625">Латина</option>
+                            <option value="300">Фокстрот</option>
+                            <option value="900">Венский вальс</option>
+                        </select>
+                    </p>
+                </label>
+                <label>
+                    Количество занятий
+                    <p>
+                        <select name="amount" id="amount">
+                            <option value="1">1</option>
+                            <option value="10">10</option>
+                            <option value="20">20</option>
+                            <option value="30">30</option>
+                        </select>
+                    </p>
+                </label>
+                <label>
+                    Уровень подготовки
+                    <p>
+                        <select name="level" id="level">
+                            <option value="1">Начальный</option>
+                            <option value="2">Базовый</option>
+                            <option value="3">Продвинутый</option>
+                        </select>
+                    </p>
+                </label>
+            </div>
+            <h3 class="center">Итого: <b id="total">0</b> руб.</h3>
         </div>
     </section>
-    <h2><a href="../index.html">Вернуться</a></h2>
+    <div class="center">
+        <h2><a href="../index.html">Вернуться</a></h2>
+    </div>
+    <footer>
+        <h2>Большооооооооооооой девиз</h2>
+        <div class="center col">
+            <div>
+                <p>Адрес</p>
+                <p>Телефон</p>
+                <p>Почта</p>
+            </div>
+            <div>
+                <p><a href="index.html">Главная страница</a></p>
+                <p><a href="pages/direction.html">Страница направления</a></p>
+                <p><a href="pages/recording.php">Страница записи</a></p>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
